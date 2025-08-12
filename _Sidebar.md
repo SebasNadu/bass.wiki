@@ -1,2 +1,2 @@
 1. home
-2. user story
+[user story](https://github.com/SebasNadu/bass/wiki/User-Story)
