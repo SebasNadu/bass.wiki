@@ -1,1 +1,1 @@
-this is a custom footer
+[bass wiki](https://github.com/SebasNadu/bass/wiki) © 2025 bass. All rights reserved.
