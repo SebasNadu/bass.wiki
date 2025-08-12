@@ -2,4 +2,4 @@
 - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
 - [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
-  - [QuickStart](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team)
+  - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team)
