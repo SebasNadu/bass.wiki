@@ -1,4 +1,4 @@
-# Welcome to the bass wiki!
+# bass wiki
 
 ## Contents
 
