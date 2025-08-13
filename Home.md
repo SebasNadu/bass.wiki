@@ -1,6 +1,6 @@
 # bass wiki
 
-## Contents
+## Links
 
 - [home](https://github.com/SebasNadu/bass/wiki)
 - [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
@@ -8,3 +8,8 @@
   - [checklist](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#collaboration-checklist)
 - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
+- [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
+
+### Meeting Notes
+
+- [Day 01](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-01-Project-Kickoff)
