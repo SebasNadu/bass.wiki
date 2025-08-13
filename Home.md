@@ -3,11 +3,14 @@
 ## Links
 
 - [home](https://github.com/SebasNadu/bass/wiki)
+
 - [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
-  - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#quickstart-guide)
   - [checklist](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#collaboration-checklist)
+  - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#quickstart-guide)
+
 - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
+
 - [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
 
 ### Meeting Notes
