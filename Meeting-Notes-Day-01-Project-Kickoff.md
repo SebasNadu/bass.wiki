@@ -47,11 +47,6 @@ The following tools were selected for collaboration:
 
 Each member shared their approach and values for this project:
 
-- **Alex**: Values stability and prefers a single well-functioning feature.
-- **Sebas**: Aims for minimal features with strong impact and reliability.
-- **Bo**: Wants to implement a recommendation system and build an impressive frontend.
-- **San**: Focuses on learning and storytelling through the process, regardless of outcome — as long as we finish what we start. *"Nothing personal!"*
-
 > 🤝 Great discussion on understanding different perspectives and aligning team expectations.
 
 ## 8. ➕ MVP Feature Discussion
