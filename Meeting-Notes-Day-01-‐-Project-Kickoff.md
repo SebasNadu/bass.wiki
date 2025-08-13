@@ -73,6 +73,8 @@ Each member shared their approach and values for this project:
 ## 🔜 Upcoming Discussion Topics
 - Decide whether to use a starter **codebase** or start **from scratch**.
 - Explore integrating **Swagger** for API documentation.
+- Discuss coding convention, commit convention and PR template.
+- Discuss about which test libraries be going to use.
 
 ---
 
