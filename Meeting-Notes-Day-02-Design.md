@@ -83,3 +83,4 @@ Defined initial entities and their relationships:
 * [ ] Add tasks to **GitHub Projects**
 * [ ] Research more about **Open Food APIs**
 * [ ] Apply the new **PR template** into the repository
+* [ ] Start refactoring our new codebase
