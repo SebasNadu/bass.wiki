@@ -14,3 +14,4 @@
 ## Meeting Notes
 
 - [Day 01](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-01-Project-Kickoff)
+- [Day 02](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-02-Design)
