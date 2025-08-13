@@ -1,7 +1,5 @@
 # bass wiki
 
-## Links
-
 - [home](https://github.com/SebasNadu/bass/wiki)
 
 - [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
@@ -13,6 +11,6 @@
 
 - [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
 
-### Meeting Notes
+## Meeting Notes
 
 - [Day 01](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-01-Project-Kickoff)
