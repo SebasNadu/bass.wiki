@@ -2,6 +2,8 @@
 
 - [home](https://github.com/SebasNadu/bass/wiki)
 
+- [development convention & strategy](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
+
 - [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
   - [checklist](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#collaboration-checklist)
   - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#quickstart-guide)
