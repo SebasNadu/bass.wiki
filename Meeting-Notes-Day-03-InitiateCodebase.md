@@ -14,7 +14,7 @@
 
 ### 🔄 User Flow Discussion
 
-* **San** presented new **User Flow Charts** to visualize service logic:
+* **San** presented new [**User Flow Charts**](https://github.com/SebasNadu/bass/wiki/User-Flow-Charts) to visualize service logic:
 
   * Member Registration
   * Order a *healthy* meal on a *Non-Freedom Day*
