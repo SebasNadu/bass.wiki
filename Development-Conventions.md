@@ -25,3 +25,5 @@
     - branch naming convention is following:
         - format: `{flag}/{title}`
         - ex) `feat/implement_recommendation_logic`, `config/apply_dependency`, `fix/third_party_exception`
+- merge and deploy strategy into `main`
+    - Monday & Friday mornings when having team daily meeting
