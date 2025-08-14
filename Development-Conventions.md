@@ -1,4 +1,4 @@
-# Development Conventions in BASS
+# Development Conventions in bass
 
 ## Coding Convention
 
