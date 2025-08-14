@@ -8,7 +8,8 @@
 
 - [development convention & strategy](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
 
-- [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
+- Charts
+  - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
 
 - [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
