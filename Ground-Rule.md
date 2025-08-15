@@ -18,6 +18,7 @@ Rules
 - Tools and workflow: 
     - use **`[URGENT]`** keyword on slack for urgent message just in case
 
+---
 
 Written by Team bass
 - Bo
