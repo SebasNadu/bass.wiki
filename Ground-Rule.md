@@ -20,6 +20,16 @@ Rules
 
 ---
 
+> "Great teams don't avoid conflict — they have ways to handle it well."
+
+### Reflection Questions
+
+- What kind of teammate do I want to be — especially under pressure?
+- What habit will I bring to make this team feel safer and smoother?
+- How can I invite feedback — and share mine — in a way that builds trust?
+
+---
+
 - created_at: 15-08-2025
 - updated_at: 15-08-2025
 
