@@ -2,6 +2,9 @@
 
 - [home](https://github.com/SebasNadu/bass/wiki)
 
+- [Ground Rule](https://github.com/SebasNadu/bass/wiki/Ground-Rule)
+  - [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
+
 - [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
   - [checklist](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#collaboration-checklist)
   - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#quickstart-guide)
@@ -14,7 +17,6 @@
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
   - [user flow](https://github.com/SebasNadu/bass/wiki/User-Flow-Charts)
 
-- [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
 
 ## Meeting Notes
 
