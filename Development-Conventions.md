@@ -18,7 +18,7 @@
 ## Branch Strategy & Git Rules
 
 - use `main` branch as our **deployment branch**
-- use `develop` branch as our **development branch**
+- use `dev` branch as our **development branch**
 - Applied branch protection rules:
     - No direct push to `main`
     - Pull Request + Approval required for merges
