@@ -16,6 +16,14 @@
 
 ## Meeting Notes
 
-- [Day 01](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-01-Project-Kickoff)
-- [Day 02](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-02-Design)
-- [Day 03](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-03-InitiateCodebase)
+- Sprint 1
+  - [Day 01](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-01-Project-Kickoff)
+  - [Day 02](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-02-Design)
+  - [Day 03](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-03-InitiateCodebase)
+  - [Day 04](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-04-SprintReview1)
+- Sprint 2
+  - [Day 05]
+  - [Day 06]
+  - [Day 07]
+  - [Day 08]
+  - [Day 09]
