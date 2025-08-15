@@ -18,26 +18,9 @@ Rules
 - Tools and workflow: 
     - use **`[URGENT]`** keyword on slack for urgent message just in case
 
----
 
-1. Discuss what values matter most to your team.
-    - alex: clear purposed communication
-        - san: sharing knowledge and tasks
-        - sebas: avoid bus factor
-        - san: communicate actively, not passively
-    - san: activeness, rather than passiveness
-    - sebas: proactiveness
-    - bo: equality 
-
-2. Identify situations you want to avoid or encourage.
-    - sebas: encourage - we all must be proud of our final result
-    - alex: avoid - feeling like my contribution to the project is low or insufficient
-    - sebas: if one cannot be at 10:00 for daily meeting, one must send message for late. And our daily meeting can be postponed to lunch or evening
-
-3. Decide on:
-    - Communication hours: min 15m, max 60m per a session
-    - Decision-making methods: 
-        - main: voting
-        - sub: use `// TODO: comment`, put-comment-on-not-sure-feature
-    - Tools and workflow: 
-        - use **`[URGENT]`** keyword on slack for urgent message just in case
+Written by Team bass
+- Bo
+- Alex
+- Sebas
+- San
