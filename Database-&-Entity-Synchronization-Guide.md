@@ -71,6 +71,6 @@ databaseChangeLog:
 
 ### 📌 Notes for Developers
 - Always run the application locally after adding a changelog to confirm mapping works.
-- Keep Liquibase master.yaml organized and chronological.
+- Keep Liquibase src/main/resources/db/changelog/db.changelog-master.yaml organized and chronological.
 - Avoid destructive changes without a rollback plan.
 - When adding relationships, ensure both entity annotations and Liquibase constraints are correct.
