@@ -20,6 +20,17 @@ Rules
 
 ---
 
+- created_at: 15-08-2025
+- updated_at: 15-08-2025
+
+**Quick Check-in**
+
+emojis
+
+<img width="319" height="252" alt="Screenshot 2025-08-15 at 17 52 51" src="https://github.com/user-attachments/assets/83a21679-de5e-4f37-83dc-f26e8c50af32" />
+
+---
+
 Written by Team bass
 - Bo
 - Alex
