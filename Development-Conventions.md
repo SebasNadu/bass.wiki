@@ -3,6 +3,7 @@
 ## Coding Convention
 
 1. Adopt IDE formatting with `ktlint` settings
+2. Follow [Kotlin Coding Convention](https://kotlinlang.org/docs/coding-conventions.html)
 
 ## Git Commit Convention
 
