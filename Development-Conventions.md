@@ -13,7 +13,7 @@
 
 1. Respect and Follow the **PR Template**
     - The template is currently saved in our Wiki
-    - Will be applied to the codebase in `.github/pull_request_template.md`
+    - applied to the codebase in `.github/pull_request_template.md`
 
 ## Branch Strategy & Git Rules
 
