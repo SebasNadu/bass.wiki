@@ -69,7 +69,7 @@ databaseChangeLog:
 - Auditability: We know who changed what and when.
 - CI/CD Friendly: Pipelines apply migrations automatically on deploy.
 
-###📌 Notes for Developers
+### 📌 Notes for Developers
 - Always run the application locally after adding a changelog to confirm mapping works.
 - Keep Liquibase master.yaml organized and chronological.
 - Avoid destructive changes without a rollback plan.
