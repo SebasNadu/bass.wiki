@@ -1,28 +1,27 @@
 # Ground Rule 1.0
 
-Creeds
-- Clear and Purposed Communication is key-factor of our team's value.
-    - We must share our knowledge, ideas, and tasks to avoid the bus-factor.
-- We should respect each other and have dignity on equality.
-- We are active players rather than passive.
-- We are Proactive.
+## Creeds
 
-Rules
-- If one cannot be at 10:00 for daily meeting, one must send message for late. And our daily meeting can be postponed to lunch or evening
-- We all must be proud of our final result.
-- We shall avoid feeling like oneself's contribution to the project is low or insufficient.
-- Communication hours: min 15m, max 60m per a session
-- Decision-making methods: 
-    - main: voting
-    - sub: use `// TODO: comment`, put-comment-on-not-sure-feature
-- Tools and workflow: 
-    - use **`[URGENT]`** keyword on slack for urgent message just in case
+* Clear and purpose-driven communication is a key value.
+* Share knowledge, ideas, and updates proactively — avoid the *bus factor*.
+* Mutual respect and equality are core to our team.
+* Be active, be proactive.
 
----
+## Rules
+
+* If you're unable to attend the 10:00 AM daily meeting, notify the team.
+  * Meeting can be rescheduled to lunch or evening.
+* Take pride in the final result — everyone contributes meaningfully.
+* Communication sessions: 15–60 minutes per session.
+* Decision-making:
+  * Primary: Team voting
+  * Secondary: `// TODO:` comments and tagging unsure items
+* Slack Communication:
+  * Use `[URGENT]` keyword for time-sensitive messages
 
 > "Great teams don't avoid conflict — they have ways to handle it well."
 
-### Reflection Questions
+## Reflection Questions
 
 - What kind of teammate do I want to be — especially under pressure?
 - What habit will I bring to make this team feel safer and smoother?
