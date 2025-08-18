@@ -2,7 +2,7 @@
 
 - **Date:** *15.08.2025.*
 - **Sprint:** Sprint 1
-- **Attendees:** Sebas, San, Bo
+- **Attendees:** Sebas, San, Bo, Alex
 
 
 ## 📌 Agenda
