@@ -22,7 +22,7 @@
   - [Day 03](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-03-InitiateCodebase)
   - [Day 04](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-04-SprintReview1)
 - Sprint 2
-  - [Day 05]
+  - [Day 05](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-05-FirstDeployment)
   - [Day 06]
   - [Day 07]
   - [Day 08]
