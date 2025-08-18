@@ -4,6 +4,9 @@
 
 1. Adopt IDE formatting with `ktlint` settings
 2. Follow [Kotlin Coding Convention](https://kotlinlang.org/docs/coding-conventions.html)
+3. For Date-Time API,
+    - Use `Instant`, rather than `LocalDateTime.now()` to prevent confusion occurred by date and time value generation based on the location.
+    - `Instant` only generate date and time based on UTC.
 
 ## Git Commit Convention
 
