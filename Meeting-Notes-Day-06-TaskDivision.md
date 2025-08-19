@@ -42,7 +42,7 @@
   - Alex & San: Responsible for generating `meal` data and exporting it to `.csv`.
   - Sebas: Will handle importing `.csv` into the database.
 - **API Documentation**
-  - San demonstrated Swagger UI integration using `springdoc-openapi`. -> **merged**
+  - San demonstrated Swagger UI integration using `springdoc-openapi`.
 - **Data Type Choice**
   - Sebas proposed replacing `Double` with `BigDecimal` for numeric fields requiring higher precision.
 - **Tag Relationship Modeling**
@@ -68,7 +68,7 @@
 - Continue refining AWS deployment via **Blue/Green** approach.
 - Push PRs incrementally to get CI/CD pipeline production-ready.
 - Finalize meal data format and import method.
-- ~~Integrate Swagger UI for internal API review.~~
+- ~~Integrate Swagger UI for internal API review.~~ -> (merged)
 - Implement precision changes with `BigDecimal`.
 - Start adding inline documentation in logic-heavy parts of the codebase.
 - Confirm relationship mappings and move towards implementation.
