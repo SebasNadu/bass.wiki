@@ -20,8 +20,10 @@
 	- PR to `dev` for features related with `member`
 	- San's proposal
 		- Merge features to `dev` branch for `meal`, `tag`, `day`, `member`, `coupon` in a consolidated PR
-- Apply `BigDecimal` over `Double` for a data type 
-- Apply and refine a logging strategy (including log levels with `info`, `warn`, `error`)
+- Apply `BigDecimal` and `logging`, as individual level domain by domain
+	- e.g., Alex - coupone, San - day, Sebas - achievement , etc.
+		- Apply `BigDecimal` over `Double` for a data type 
+		- Apply and refine a logging strategy (including log levels with `info`, `warn`, `error`)
 - Prepare Friday Sprint 2 Review
 
 ---
