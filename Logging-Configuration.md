@@ -57,25 +57,49 @@ The BASS app uses:
 
 ### Log File Rotation
 
-Log files are stored in the logs/ directory and follow a combined time and size-based rolling strategy:
-  ```bash
-  <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
-      <fileNamePattern>logs/app-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
-      <maxFileSize>10MB</maxFileSize>
-      <maxHistory>10</maxHistory>
-      <totalSizeCap>100MB</totalSizeCap>
-  </rollingPolicy>
+Log files are stored in the `logs/` directory and use a **combined time and size-based rolling strategy**. The rolling policy is configured as follows:
 
-  ```bash
+```xml
+<rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+    <fileNamePattern>logs/app-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+    <maxFileSize>10MB</maxFileSize>
+    <maxHistory>10</maxHistory>
+    <totalSizeCap>100MB</totalSizeCap>
+</rollingPolicy>
+```
 
 #### Behavior:
-- A new log file is created daily or after the file reaches 10MB
-- Keeps last 10 files
-- Deletes old logs when total log size exceeds 100MB
+
+  * A new log file is created daily or when the current log file reaches **10MB**.
+  * The system keeps a maximum of the last **10 files**.
+  * Older logs are automatically deleted when the total log directory size exceeds **100MB**.
+
+-----
 
 ### Colorized Console Output
-- `INFO` — Green
-- `WARN` — Yellow
-- `ERROR` — Red
 
-[Logging Best Practices](url)
+Log messages are color-coded in the console for better readability:
+
+  * `INFO` — Green
+  * `WARN` — Yellow
+  * `ERROR` — Red
+
+-----
+
+### Extending and Customizing
+
+To change log levels for specific packages or classes, you can use the `<logger>` element.
+
+```xml
+<logger name="bass" level="DEBUG"/>
+```
+
+-----
+
+### References
+
+  [Spring Boot Logging Documentation](https://docs.spring.io/spring-boot/reference/features/logging.html#features.logging)
+
+  [Logback Manual](https://logback.qos.ch/manual/index.html)
+
+  [Logging Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
