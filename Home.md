@@ -8,6 +8,7 @@
   - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#quickstart-guide)
 - [development convention & strategy](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
 - [Database & Entity Synchronization Guide](https://github.com/SebasNadu/bass/wiki/Database-&-Entity-Synchronization-Guide)
+  - [Database Configuration](https://github.com/SebasNadu/bass/wiki/Database-Configuration)
 - Charts
   - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
