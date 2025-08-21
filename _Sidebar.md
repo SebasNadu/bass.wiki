@@ -1,3 +1,3 @@
 - Logging
-  - [Configuration](Logging Configuration)
-  - [Best Practices](Logging Best Practices)
+  - [Configuration](https://github.com/SebasNadu/bass/wiki/Logging-Configuration)
+  - [Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
