@@ -1,3 +1,12 @@
+- Meetings
+  - [Meeting Day 01](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-01-Project-Kickoff)
+  - [Meeting Day 02](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-02-Design)
+  - [Meeting Day 03](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-03-InitiateCodebase)
+  - [Meeting Day 04](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-04-SprintReview1)
+  - [Meeting Day 05](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-05-FirstDeployment)
+  - [Meeting Day 06](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-06-TaskDivision)
+  - [Meeting Day 07](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-07-StatusCheck)
+  - [Meeting Day 08](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-08-Draft)
 - Logging
   - [Configuration](https://github.com/SebasNadu/bass/wiki/Logging-Configuration)
   - [Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
