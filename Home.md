@@ -1,5 +1,7 @@
 # bass wiki
 
+> bass, Build A Sustainable Streak
+
 - [home](https://github.com/SebasNadu/bass/wiki)
 - [Ground Rule](https://github.com/SebasNadu/bass/wiki/Ground-Rule)
   - [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
