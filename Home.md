@@ -9,6 +9,7 @@
 - [development convention & strategy](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
 - [Database & Entity Synchronization Guide](https://github.com/SebasNadu/bass/wiki/Database-&-Entity-Synchronization-Guide)
   - [Database Configuration](https://github.com/SebasNadu/bass/wiki/Database-Configuration)
+- [Setup Intellij IDE to run the dev Environment](https://github.com/SebasNadu/bass/wiki/Setup-Intellij-IDE-to-run-the-dev-Environment)
 - Charts
   - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
