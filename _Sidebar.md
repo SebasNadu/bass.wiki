@@ -16,3 +16,6 @@
 - Logging
   - [Configuration](https://github.com/SebasNadu/bass/wiki/Logging-Configuration)
   - [Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
+- Team
+  - [The crew](https://github.com/SebasNadu/bass/wiki/The-Crew#crew-of-bass)
+  - [Ground rule](https://github.com/SebasNadu/bass/wiki/Ground-Rule)
