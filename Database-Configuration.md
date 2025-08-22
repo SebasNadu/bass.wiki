@@ -19,7 +19,7 @@ GRANT CONNECT ON DATABASE bassdb TO username;
 -- Allow usage of the schema (e.g., public)
 GRANT USAGE ON SCHEMA public TO username;
 
-GRANT CREATE ON SCHEMA public TO my_user;
+GRANT CREATE ON SCHEMA public TO username;
 ```
 
 **3. Grant specific table privileges (but no `DROP`):**
