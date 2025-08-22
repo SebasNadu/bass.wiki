@@ -96,10 +96,14 @@ To change log levels for specific packages or classes, you can use the `<logger>
 
 -----
 
+### Logging Best Practices
+
+[Read more about Logging Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
+
+-----
+
 ### References
 
   [Spring Boot Logging Documentation](https://docs.spring.io/spring-boot/reference/features/logging.html#features.logging)
 
   [Logback Manual](https://logback.qos.ch/manual/index.html)
-
-  [Logging Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
