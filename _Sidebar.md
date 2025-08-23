@@ -19,6 +19,7 @@
 - Team
   - [The crew](https://github.com/SebasNadu/bass/wiki/The-Crew#crew-of-bass)
   - [Ground rule](https://github.com/SebasNadu/bass/wiki/Ground-Rule)
+  - [Quick Start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team)
 - Setup
   - [Intellij](https://github.com/SebasNadu/bass/wiki/Setup-Intellij-IDE-to-run-the-dev-Environment)
 - Pull Request
