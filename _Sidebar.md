@@ -13,6 +13,7 @@
 - UI
   - [User Flow Charts](https://github.com/SebasNadu/bass/wiki/User-Flow-Charts)
   - [User Story](https://github.com/SebasNadu/bass/wiki/User-Story)
+  - [Figma](https://www.figma.com/design/eGNq2Xx8ZPKMoEEAZwV9rZ/Plated---Bojana?node-id=0-1&p=f&t=AOE5btedEjeBHyJF-0)
 - Logging
   - [Configuration](https://github.com/SebasNadu/bass/wiki/Logging-Configuration)
   - [Best Practices](https://github.com/SebasNadu/bass/wiki/Logging-Best-Practices)
