@@ -23,3 +23,5 @@
   - [Intellij](https://github.com/SebasNadu/bass/wiki/Setup-Intellij-IDE-to-run-the-dev-Environment)
 - Pull Request
   - [Template](https://github.com/SebasNadu/bass/wiki/Pull-Request-Template)
+- Conventions
+  - [Development Conventions](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
