@@ -12,6 +12,7 @@
   - [Database Configuration](https://github.com/SebasNadu/bass/wiki/Database-Configuration)
 - UI
   - [User Flow Charts](https://github.com/SebasNadu/bass/wiki/User-Flow-Charts)
+  - [Recommendation System User Flow](https://github.com/SebasNadu/bass/wiki/Recommendation-System-User-Flow)
   - [User Story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [Figma](https://www.figma.com/design/eGNq2Xx8ZPKMoEEAZwV9rZ/Plated---Bojana?node-id=0-1&p=f&t=AOE5btedEjeBHyJF-0)
 - AWS
