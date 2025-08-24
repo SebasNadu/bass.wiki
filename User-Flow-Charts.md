@@ -1,2 +1,1 @@
 ![UserFlowCharts_init-2025-08-15-0957](https://github.com/user-attachments/assets/8adf0b8f-c3e3-4df8-8402-5afac66e2e63)
-<img width="468" height="701" alt="Screenshot 2025-08-22 at 15 26 30" src="https://github.com/user-attachments/assets/dc5c4f82-a40b-4648-a3f3-8c2b60af645b" />
