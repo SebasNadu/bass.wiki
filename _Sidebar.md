@@ -16,7 +16,7 @@
   - [User Story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [Figma](https://www.figma.com/design/eGNq2Xx8ZPKMoEEAZwV9rZ/Plated---Bojana?node-id=0-1&p=f&t=AOE5btedEjeBHyJF-0)
 - AWS
-  - [ourv deployed link](https://bass-dev-alb-1133887665.ap-northeast-2.elb.amazonaws.com/api/meals)
+  - [our deployed link](https://bass-dev-alb-1133887665.ap-northeast-2.elb.amazonaws.com/api/meals)
 - Swagger
   - [Swagger Docs](https://bass-dev-alb-1133887665.ap-northeast-2.elb.amazonaws.com/swagger-ui/index.html)
 - Logging
