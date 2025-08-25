@@ -29,5 +29,5 @@
   - [Day 05](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-05-FirstDeployment)
   - [Day 06](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-06-TaskDivision)
   - [Day 07](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-07-StatusCheck)
-  - [Day 08](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-08-Draft)
+  - [Day 08](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-08-Progress)
   - [Day 09]
