@@ -18,6 +18,7 @@
 - AWS
   - [our deployed link](https://bass-dev-alb-1133887665.ap-northeast-2.elb.amazonaws.com/api/meals)
 - Swagger
+  - [Swagger for testing](http://43.201.85.92/swagger-ui/index.html#/)
   - [Swagger Docs](https://bass-dev-alb-1133887665.ap-northeast-2.elb.amazonaws.com/swagger-ui/index.html)
 - Logging
   - [Configuration](https://github.com/SebasNadu/bass/wiki/Logging-Configuration)
