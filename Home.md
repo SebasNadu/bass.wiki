@@ -30,4 +30,10 @@
   - [Day 06](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-06-TaskDivision)
   - [Day 07](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-07-StatusCheck)
   - [Day 08](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-08-Progress)
-  - [Day 09]
+  - [Day 09](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-09-SprintReview2)
+- Sprint 3
+  - [Day 10]
+  - [Day 11]
+  - [Day 12]
+  - [Day 13]
+  - [D-Day]
