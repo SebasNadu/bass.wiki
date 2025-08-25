@@ -6,7 +6,7 @@
   - [Meeting Day 05](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-05-FirstDeployment)
   - [Meeting Day 06](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-06-TaskDivision)
   - [Meeting Day 07](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-07-StatusCheck)
-  - [Meeting Day 08](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-08-Draft)
+  - [Meeting Day 08](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-08-Progress)
 - Database
   - [Database & Entity Synchronization Guide](https://github.com/SebasNadu/bass/wiki/Database-&-Entity-Synchronization-Guide)
   - [Database Configuration](https://github.com/SebasNadu/bass/wiki/Database-Configuration)
