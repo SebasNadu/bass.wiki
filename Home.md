@@ -34,6 +34,6 @@
 - Sprint 3
   - [Day 10](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-10-D%E2%80%904)
   - [Day 11](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-11-D%E2%80%903)
-  - [Day 12]
+  - [Day 12](https://github.com/SebasNadu/bass/wiki/Meeting-Notes-Day-12-D%E2%80%902)
   - [Day 13]
   - [D-Day]
