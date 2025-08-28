@@ -1,0 +1,66 @@
+Presentation draft
+- Introduction
+	- Team intro
+		- what the project is about
+			- problem to solve
+			- purpose of this project
+		- constraints
+			- time
+			- location
+			- knowledge
+			- communication
+	- Features
+		- recommendation system
+		- achievement - coupon system
+		- AI search
+- Tech & Architecture
+	- Tech Stack
+		- system diagram
+	- Key backend components
+		- liquibase + postgresql
+		- logging system
+		- docker
+		- github action
+		- swagger
+		- AWS codepipeline
+	- Notable design decision & trade-off
+		- why liquibase + posgresql
+		- why JWT
+		- why Event-driven 
+		- why docker
+			- decision of dev env and prod dev
+		- how to fill data into our database
+			- why python script
+			- why through application, not directly to db
+		- why `Instant` not `LocalDateTime`
+- Demo
+	- Bob case
+		- user registration
+		- AI search
+		- one order to show streak incrementation
+	- Shakira case
+		- user login
+		- user profie
+		- add to cart
+		- order meal (fast-food)
+			- with coupon
+		- reset streak
+	- tricky logic to implement & edge case
+		- recommendation logic
+			- the logic depends higly on data, but generation of 100s 1000s of data consumed lots of time than expected
+			- entity design was not fully ready to implement complex recommendation system
+		- Streak system
+			- check on continuous ordering of member for strict streak system
+		- Event-design
+			- separation of transaction between order and event
+- Production & Performance
+	- brief mention on CI/CD pipeline
+	- logging, monitoring, https, custom domain
+	- performance challenges
+		- physical constraints
+		- improvement
+			- before index, after index
+- Reflection
+	- biggest challenge
+	- what worked well
+	- what would do differently next time
