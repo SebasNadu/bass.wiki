@@ -16,6 +16,8 @@
   - [user story](https://github.com/SebasNadu/bass/wiki/User-Story)
   - [business logic](https://github.com/SebasNadu/bass/wiki/User-Story:-Business-Logic)
   - [user flow](https://github.com/SebasNadu/bass/wiki/User-Flow-Charts)
+- Presentation
+  - [Draft](https://github.com/SebasNadu/bass/wiki/Presentation-draft)
 
 
 ## Meeting Notes
