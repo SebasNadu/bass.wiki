@@ -2,13 +2,13 @@
 
 > bass, Build A Sustainable Streak
 
-- [home](https://github.com/SebasNadu/bass/wiki)
+- [Home](https://github.com/SebasNadu/bass/wiki)
 - [Ground Rule](https://github.com/SebasNadu/bass/wiki/Ground-Rule)
   - [crew](https://github.com/SebasNadu/bass/wiki/The-Crew)
-- [collaboration tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
+- [Collaboration Tools](https://github.com/SebasNadu/bass/wiki/Collaboration-Tools-for-%22bass%22)
   - [checklist](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#collaboration-checklist)
   - [quick start](https://github.com/SebasNadu/bass/wiki/QuickStart-Guide-for-Our-Team#quickstart-guide)
-- [development convention & strategy](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
+- [Development Convention & Strategy](https://github.com/SebasNadu/bass/wiki/Development-Conventions)
 - [Database & Entity Synchronization Guide](https://github.com/SebasNadu/bass/wiki/Database-&-Entity-Synchronization-Guide)
   - [Database Configuration](https://github.com/SebasNadu/bass/wiki/Database-Configuration)
 - [Setup Intellij IDE to run the dev Environment](https://github.com/SebasNadu/bass/wiki/Setup-Intellij-IDE-to-run-the-dev-Environment)
